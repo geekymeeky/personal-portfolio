@@ -45,14 +45,14 @@ const Experience: React.FC = () => {
                 
                 <div className="md:w-2/3 bg-surface border border-border p-8 rounded-3xl hover:border-primary/50 transition-colors duration-500 shadow-xl">
                   <div 
-                    className="text-body text-text-muted/90 mb-6 leading-relaxed line-clamp-4" 
+                    className="text-body text-text-muted/90 mb-6 leading-relaxed line-clamp-4 prose prose-invert prose-strong:text-white prose-strong:font-bold prose-ul:pl-4 prose-li:mb-2 prose-li:marker:text-primary"
                     dangerouslySetInnerHTML={{ __html: exp.description }} 
                   />
                   <Link 
                     to={`/experience/${exp.id}`} 
-                    className="inline-flex items-center gap-2 text-primary font-semibold group/link"
+                    className="inline-flex items-center gap-2 text-primary font-semibold group/link hover:text-white transition-colors"
                   >
-                    View Details <span className="group-hover/link:translate-x-1 transition-transform">→</span>
+                    View Business Impact <span className="group-hover/link:translate-x-1 transition-transform">→</span>
                   </Link>
                 </div>
               </div>
