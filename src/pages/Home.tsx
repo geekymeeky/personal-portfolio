@@ -13,10 +13,10 @@ const Home: React.FC = () => {
   return (
     <>
       <Helmet>
-        <title>Srijan Kumar Gupta | Salesforce Developer</title>
-        <meta name="description" content="Portfolio of Srijan Kumar Gupta, a certified Salesforce Developer specializing in LWC, Apex, and AWS Integrations." />
-        <meta property="og:title" content="Srijan Kumar Gupta | Salesforce Developer" />
-        <meta property="og:description" content="Portfolio of Srijan Kumar Gupta, a certified Salesforce Developer specializing in LWC, Apex, and AWS Integrations." />
+        <title>Srijan Kumar Gupta | Salesforce Developer & Architect</title>
+        <meta name="description" content="Portfolio of Srijan Kumar Gupta, a Salesforce Developer & Architect specializing in Apex, LWC, Data Cloud, and creating high-speed, maintainable CRM solutions." />
+        <meta property="og:title" content="Srijan Kumar Gupta | Salesforce Developer & Architect" />
+        <meta property="og:description" content="Portfolio of Srijan Kumar Gupta, a Salesforce Developer & Architect specializing in Apex, LWC, Data Cloud, and creating high-speed, maintainable CRM solutions." />
         <meta property="og:type" content="website" />
       </Helmet>
       

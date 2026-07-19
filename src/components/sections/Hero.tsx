@@ -50,7 +50,7 @@ const Hero: React.FC = () => {
           Hi, I'm <strong className="text-white font-medium">{resumeData.basics.name}</strong>. I build fast, scalable Salesforce solutions that help businesses automate workflows and increase revenue.
         </p>
         
-        <div className="flex flex-col sm:flex-row gap-6 items-center">
+        <div className="flex flex-col sm:flex-row gap-4 items-center">
           <a 
             href="#projects" 
             className="group relative inline-flex items-center gap-3 px-8 py-4 bg-primary text-dark rounded-full font-bold text-lg overflow-hidden transition-transform hover:scale-105"
@@ -60,12 +60,19 @@ const Hero: React.FC = () => {
           </a>
           
           <a 
-            href="https://calendly.com/srijankrgupta/30min" 
-            target="_blank" 
+            href={`mailto:${resumeData.basics.email}`}
+            className="inline-flex items-center gap-3 px-8 py-4 text-white border border-border rounded-full font-semibold text-lg hover:bg-surface hover:border-primary/50 transition-all"
+          >
+            Get in Touch
+          </a>
+
+          <a
+            href="/resume.pdf"
+            target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 px-8 py-4 text-white border border-border rounded-full font-semibold text-lg hover:bg-surface hover:border-primary/50 transition-all"
           >
-            Hire Me
+            Download Resume
           </a>
         </div>
       </motion.div>

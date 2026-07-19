@@ -40,7 +40,7 @@ const Projects: React.FC = () => {
                 <div className="flex-1">
                   <h3 className="heading-lg !mb-4 text-white group-hover:text-primary transition-colors duration-300">{proj.name}</h3>
                   <div 
-                    className="text-body text-text-muted/90 mb-8 leading-relaxed max-w-3xl line-clamp-3" 
+                    className="text-body text-text-muted/90 mb-8 leading-relaxed max-w-3xl line-clamp-3 prose prose-invert prose-strong:text-white prose-strong:font-bold"
                     dangerouslySetInnerHTML={{ __html: proj.description }} 
                   />
                 </div>
@@ -48,9 +48,9 @@ const Projects: React.FC = () => {
                 <div className="mt-auto pt-8 border-t border-border/50">
                   <Link 
                     to={`/project/${proj.id}`} 
-                    className="inline-flex items-center gap-2 text-white font-semibold group/link uppercase tracking-widest text-sm"
+                    className="inline-flex items-center gap-2 text-white font-semibold group/link uppercase tracking-widest text-sm hover:text-primary transition-colors"
                   >
-                    Read Case Study <span className="group-hover/link:translate-x-2 text-primary transition-transform">→</span>
+                    View Business Impact <span className="group-hover/link:translate-x-2 text-primary transition-transform">→</span>
                   </Link>
                 </div>
               </div>

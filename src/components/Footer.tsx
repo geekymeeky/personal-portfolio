@@ -22,6 +22,27 @@ const Footer: React.FC = () => {
           Srijan<span className="text-primary">.</span>
         </div>
 
+        {/* Social Links */}
+        <div className="flex items-center gap-4">
+          {resumeData.sections.profiles.items.map((profile) => (
+            <a
+              key={profile.id}
+              href={profile.website.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-text-muted hover:text-primary transition-colors text-sm font-medium"
+            >
+              {profile.network}
+            </a>
+          ))}
+          <a
+            href={`mailto:${resumeData.basics.email}`}
+            className="text-text-muted hover:text-primary transition-colors text-sm font-medium"
+          >
+            Email
+          </a>
+        </div>
+
         {/* Copyright */}
         <div className="text-text-muted text-[0.9rem]">
           &copy; {currentYear} {resumeData.basics.name}. All Rights Reserved.
